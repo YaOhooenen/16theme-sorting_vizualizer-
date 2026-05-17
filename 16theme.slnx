@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="16theme/16theme.vcxproj" Id="8e91c24e-f20b-49dd-85f5-72276276056d" />
+</Solution>

@@ -1,0 +1,3 @@
+C:/Users/iusvi/source/repos/16theme/16theme/build/CMakeFiles/sorting_visualizer.dir
+C:/Users/iusvi/source/repos/16theme/16theme/build/CMakeFiles/edit_cache.dir
+C:/Users/iusvi/source/repos/16theme/16theme/build/CMakeFiles/rebuild_cache.dir
